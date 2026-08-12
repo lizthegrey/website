@@ -261,6 +261,20 @@ a:hover {
     margin-left: auto;
 }
 
+.topics-grid li.featured-topic {
+    border-left: 2px solid var(--accent-color);
+    padding-left: calc(var(--spacing-unit) * 1.5);
+}
+
+.topics-grid .topic-flag {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 0.4rem;
+}
+
 .topics-grid h3 {
     font-size: 1.15rem;
     font-weight: 500;
